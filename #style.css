@@ -1,0 +1,38 @@
+css
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #ebebeb, #052f59);
+    padding: 40px;
+    margin: 0;
+    color: #333;
+}
+
+/* Tarjetas */
+.card {
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-left: 6px solid rgb(59, 171, 194);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efecto hover */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Opcional: títulos dentro de la card */
+.card h2 {
+    margin-top: 0;
+    color: rgb(59, 171, 194);
+}
+
+/* Opcional: texto */
+.card p {
+    line-height: 1.6;
+}
