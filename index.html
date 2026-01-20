@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Hola, Mi nombre es Noemí y este es mi trabajo</h1>
+
+    <h2>Mis proyectos</h2>
+
+    {% for project in project %}
+        <div class="card">
+            <h3>{{project.name}}</h3>
+            <p>{{project.descripcion}}</p>
+            <p>{{project.link}}</p>
+        </div>
+    {% endfor %}
+
+    <h2>Contacto</h2>
+
+    <form action="/contact" method="post">
+        <input name="name" placeholder="Tu nombre">
+        <textarea name="message" placeholder="Tu mensaje"></textarea>
+        <button>Enviar</button>
+    </form>
+
+</body>
+</html>
